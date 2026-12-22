@@ -1,6 +1,6 @@
 // La Piedra Bruta del Aprendiz · trabajo sin conexión
 // Al publicar cambios, sube este número (v2.2, v2.3...) para que las apps instaladas se actualicen.
-const VERSION = "piedra-bruta-v7.1";
+const VERSION = "piedra-bruta-v7.2";
 const APP = [
   "./", "index.html", "temas.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon.svg",
@@ -13,8 +13,9 @@ const APP = [
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(APP)).then(() => self.skipWaiting()));
 });
+// Otros proyectos comparten este dominio: solo se borran las copias viejas de este.
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("piedra-bruta-") && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", e => {
   const req = e.request;
