@@ -17,11 +17,11 @@ const HERR ={
 const T = [
   // ---- EL MARTILLO
 {n:1,pag:"9–18",g:"martillo",t:"La Cámara de Preparación",
- i:"Antes de recibir la Luz, el aspirante queda a solas consigo mismo en un recinto oscuro de reflexión. Ahí muere simbólicamente el hombre vulgar, ignorante e inexperto, para renacer a la virtud: el paso de las tinieblas de la ignorancia a la ciencia y la verdad.",
- f:"El negro del recinto representa la ignorancia, el misterio y lo desconocido. Frente a los emblemas de la muerte, el aspirante medita sus deberes con Dios, con sus semejantes y consigo mismo: conocer, amar y respetar. Para el libro, quien no se conoce a sí mismo jamás podrá conocer a sus semejantes ni al Gran Arquitecto del Universo.",
+ i:"Antes de recibir la Luz, el aspirante queda a solas consigo mismo en un recinto oscuro, alumbrado apenas por una pequeña llama sepulcral y rodeado de símbolos que lo invitan a examinar su conciencia. Ahí muere simbólicamente el profano. Pero esa muerte no es una meta: es el comienzo de un trabajo constante sobre sí mismo. Por eso se llama de preparación; todavía faltan los viajes hacia la luz, la verdad y la virtud.",
+ f:"La oscuridad de la cámara representa la ignorancia, el misterio y lo desconocido. Frente a los emblemas de la muerte, el aspirante medita sus deberes con Dios, con sus semejantes y consigo mismo: conocer, amar y respetar. Para el libro, quien no se conoce a sí mismo jamás podrá conocer a sus semejantes ni al Gran Arquitecto del Universo.",
  m:"La mejor herencia que un hombre deja a los suyos es la educación, no los bienes. La riqueza que no nace del esfuerzo propio rara vez da fruto; el tiempo perdido nunca se recupera; el pan ha de repartirse con equidad, y nadie resuelve solo los problemas de la vida: hay que unirse en hermandad.",
  e:"La Cámara figura el centro de la Tierra, de donde venimos y adonde volveremos: lo que fuimos, lo que somos y lo que seremos. Es la purificación por el elemento tierra bajo la impresión de la muerte, heredada de las iniciaciones de los misterios egipcios; para el libro, el origen del espiritualismo masónico.",
- p:"¿Qué parte de mi vida anterior debía quedarse en aquella cámara?"},
+ p:"¿Qué empecé a dejar en aquella cámara, y qué sigo cargando todavía?"},
 {n:2,pag:"19–25",g:"martillo",t:"El Triangular",
  i:"La plancha triangular pregunta al aspirante por sus deberes para con Dios, para con sus semejantes y para consigo mismo, y le pide hacer su testamento. Es la primera prueba moral e intelectual de quien llama a la puerta del Templo; sus respuestas se profundizan en los temas 21, 22 y 23.",
  f:"El triángulo equilátero, primera de las superficies geométricas, representa a la Naturaleza y a sus tres fuerzas: germinación, generación y regeneración. El libro le da tres lecturas, moral, física e intelectual, y concluye que quien es útil a sí mismo lo es a sus semejantes y aun a la Divinidad.",
@@ -38,13 +38,13 @@ const T = [
  i:"Los pueblos antiguos guardaron su sabiduría en templos de misterios, a los que solo se llegaba tras pruebas severas. La Masonería conserva esa tradición con pruebas morales y físicas puramente simbólicas. Su lección: nadie sabe educar si antes no ha recibido educación, ni sabrá mandar si antes no aprendió a obedecer.",
  f:"Imitar hoy las antiguas iniciaciones sería una parodia: el valor de un hombre no depende de su astucia ni de su fuerza bruta. Las pruebas morales se reducen a las tres preguntas, que tocan tres órdenes: Dios, el metafísico; la humanidad, el de la conducta; el hombre, el científico.",
  m:"Conocer, amar y respetar a Dios, a la humanidad y a uno mismo. Al candidato se le debe respeto: nunca preguntas que hieran sus creencias ni trato burlesco, sino convencimiento razonable. De ahí nacen los deberes de enseñar al que no sabe, auxiliar al necesitado y proteger al débil.",
- e:"Menfis, Eleusis, Caldea y Tebas iniciaban por la tierra, el aire, el agua y el fuego, los cuatro elementos sagrados de los antiguos. La Cámara de Reflexiones es el seno de la Tierra, origen y última morada; toda iniciación es el nacimiento de una vida nueva.",
+ e:"Menfis, Eleusis, Caldea y Tebas iniciaban por la tierra, el aire, el agua y el fuego, los cuatro elementos sagrados de los antiguos. La Cámara de Reflexiones es el seno de la Tierra, origen y última morada; toda iniciación es el comienzo de una vida nueva.",
  p:"¿En qué aspecto de mi vida todavía me toca aprender a obedecer antes de mandar?"},
 {n:12,pag:"109–114",g:"martillo",t:"Las Herramientas del Aprendiz",
  i:"Las herramientas propias del Aprendiz son el martillo y la regla de 24 pulgadas, y además el mandil. Con ellas labra su piedra bruta: el martillo es la fuerza de voluntad; la regla, la línea recta del deber y del derecho; el mandil, la pureza de su trabajo.",
  f:"Cada grado tiene sus herramientas, y cada una es un símbolo: en Masonería se levantan templos a la virtud y edificios espirituales a la conciencia. El libro habla de despojarse de la envoltura material para modelar la espiritual.",
  m:"El martillo es la lucha entre el bien y el mal: modelar las costumbres, dominar las pasiones, eliminar los vicios y perfeccionar el carácter. La regla reparte el día en tres partes iguales: ocho horas de trabajo, ocho de ejercicio del cuerpo y de la mente, y ocho de descanso.",
- e:"El libro describe el martillo «verdadero» como tres cuerpos: un prisma triangular cuyo filo corrige, un cubo que es la voluntad y el equilibrio, y un cilindro que golpea y purifica; el mango es el talento. En manos del Venerable y los Vigilantes se llama mallete, del sánscrito «mac»: golpear.",
+ e:"El libro describe el martillo «verdadero» formado por tres cuerpos: un prisma triangular cuyo filo corrige, un cubo que es la voluntad y el equilibrio, y un cilindro que golpea y purifica; el mango es el talento. En manos del Venerable y los Vigilantes se llama mallete, del sánscrito «mac»: golpear.",
  p:"¿Cómo repartí ayer mis 24 horas entre trabajo, estudio y descanso?"},
 {n:14,pag:"125–131",g:"martillo",t:"El Juramento",r:1,
  i:"El juramento es una obligación contraída por voluntad propia, que pone a prueba la decisión, el carácter y la energía del hombre. Compromete su honor ante el Ara de por vida.",
@@ -156,7 +156,7 @@ const T = [
  i:"La palabra se asocia al constructor que golpea y labra la piedra. El Ritual define al masón como un hombre discreto, íntegro y probo, amigo y defensor del débil como del fuerte, del pobre como del rico, si son virtuosos.",
  f:"El libro da tres sentidos: en lo material, el constructor que trabaja a cal y canto; en lo moral, el que practica la perfección de las costumbres; en lo intelectual, el que lucha por la ilustración. El masón es constructor libre de su propio destino y ciudadano del universo.",
  m:"No son los signos ni los grados altos lo que da buen nombre al masón, sino sus virtudes y la perfección de sus actos. Debe enseñar al que no sabe, orientar y corregir a quien yerra, y dar ejemplo de moralidad y disciplina.",
- e:"Las etimologías que recoge el libro van del sánscrito «mach», golpear, al griego «masso», martillo, y al alemán «Metz», cantero; otras, simbólicas, leen «busco mi salvación» o «mystes», iniciado. Al entrar al Templo deja de ser el hombre vulgar y se vuelve hijo de la Luz.",
+ e:"Las etimologías que recoge el libro van del sánscrito «mach», golpear, al griego «masso», martillo, y al alemán «Metz», cantero; otras, simbólicas, leen «busco mi salvación» o «mystes», iniciado. Al entrar al Templo empieza a dejar atrás al hombre vulgar para hacerse, con su trabajo, hijo de la Luz.",
  p:"¿Qué tendría que ver en mí alguien que no sabe que soy masón?"},
 {n:26,pag:"223–229",g:"mandil",t:"Conceptos del Vicio",
  i:"El vicio es el hábito que pervierte los instintos y la moral del hombre y daña a la familia y a la sociedad. Conocerlo con detalle es el primer paso para huir de él y para la regeneración moral.",
@@ -205,7 +205,7 @@ const T = [
  f:"Aprendiz viene del latín apprehendere: el que aprende. El grado enseña el paso de la barbarie a la civilización, de la ignorancia a la ilustración, del oscurantismo a la sabiduría, y a distinguir el bien del mal. Sus enseñanzas buscan sembrar la duda en el corazón del iniciado para despertar su talento.",
  m:"El Aprendiz no va a la Logia solo a ver, oír y callar: debe estudiar, investigar y preguntar a sus Maestros. Formar el carácter, modelar las costumbres y corregir los errores; vivir en sociedad, respetar las leyes y servir. La virtud perfecta es imposible, pero se persigue.",
  e:"El grado se emparenta con el aspirante de Tebas, el iniciado de Eleusis, el soldado de Mitra y el catecúmeno cristiano: hombres que se distinguieron por su fe, su abnegación y su deseo de servir.",
- p:"Ahora que la piedra está descubierta, ¿qué obra quiero construir con ella?"}
+ p:"Ahora que conozco mejor mi piedra, ¿qué obra quiero empezar a construir con ella?"}
 ];
 
 window.PIEDRA = { HERR, T };

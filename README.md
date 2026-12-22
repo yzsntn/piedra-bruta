@@ -18,6 +18,12 @@ Publicada en <https://yzsntn.github.io/piedra-bruta/>.
   Nunca se publican palabras, signos, toques, marchas, baterías, la edad simbólica ni
   detalles de ceremonias.
 
+## Brutito
+
+Es el protagonista: empieza sin saber (`atento`), duda ante la pregunta (`pensando`), reconoce
+el avance (`sereno`) y calla en los temas reservados (`reservado`). Habla de «nosotros». Sus
+dibujos en `assets/brutito/` son copia de `identidad/brutito/svg/color/` y no se modifican.
+
 ## Archivos
 
 | Archivo | Qué es |
@@ -26,15 +32,15 @@ Publicada en <https://yzsntn.github.io/piedra-bruta/>.
 | `temas.js` | El texto de las 33 fichas. Aquí se corrigen los contenidos. |
 | `sw.js` | Service worker: guarda la app para usarla sin internet. |
 | `manifest.webmanifest`, `icons/` | Datos e íconos para instalarla como app. |
-| `fonts/` | Cinzel y Cormorant Garamond (licencia OFL). |
-| `assets/` | Fotografías de archivo; su procedencia y licencia están en `assets/credits.json` y en el pie de la página. |
+| `fonts/` | Jost y Cormorant Garamond (licencia OFL). |
+| `assets/` | Logotipo y cadena de Sillar, y fotografías de archivo; su procedencia y licencia están en `assets/credits.json` y en el pie de la página. |
 | `og-image.jpg` | Imagen que aparece al compartir el enlace. |
 
 ## Cómo corregir un texto
 
 1. Abre `temas.js` y busca el tema por su número (`n:`).
 2. Cambia solo lo que está entre comillas; conserva comas y llaves.
-3. En `sw.js`, sube el número de `VERSION` (por ejemplo, de `v6.1` a `v6.2`).
+3. En `sw.js`, sube el número de `VERSION` (por ejemplo, de `v7.1` a `v7.2`).
    Sin este paso, las apps ya instaladas no reciben el cambio.
 4. Sube los cambios a GitHub; GitHub Pages publica en unos minutos.
 
